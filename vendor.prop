@@ -7,3 +7,8 @@ persist.vendor.camera.physical.num=5
 
 # Radio
 ro.vendor.radio.imei.sv=46
+
+# Surfaceflinger
+ro.surface_flinger.has_wide_color_display=false
+ro.surface_flinger.max_frame_buffer_acquired_buffers=3
+ro.surface_flinger.set_touch_timer_ms=200
