@@ -1,6 +1,8 @@
 # Audio
 persist.vendor.audio.fluence.voicecomm=true
+persist.vendor.audio.speaker.stereo=false
 persist.vendor.audio.voicecall.speaker.stereo=true
+vendor.audio_hal.period_size=240
 
 # Camera
 persist.vendor.camera.physical.num=5
