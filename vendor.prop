@@ -1,5 +1,6 @@
 # Audio
 persist.vendor.audio.fluence.voicecomm=true
+persist.vendor.audio.speaker.stereo=false
 persist.vendor.audio.voicecall.speaker.stereo=true
 
 # Camera
