@@ -20,3 +20,11 @@ on property:vendor.hw.fps.ident=goodix
 on boot
     chown system system /sys/class/touchscreen/primary/gesture
     chmod 0660 /sys/class/touchscreen/primary/gesture
+
+on property:dev.bootcomplete=1 && property:ro.vendor.hw.ram=4GB
+    write /sys/block/${dev.mnt.dev.root}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.system_ext}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.product}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.vendor}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.dev.data}/queue/read_ahead_kb 128
+    write /sys/block/${dev.mnt.rootdisk.data}/queue/read_ahead_kb 128
